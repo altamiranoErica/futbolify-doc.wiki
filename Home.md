@@ -1,4 +1,4 @@
-# FUTBOLIFY
+# CROWDIFY
 
 Es una aplicación web orientada a los fanáticos de los deportes, que quieran participar de la selección de música que se escucha en los distintos ambientes del estadio, o bien, que quieran llevar la música de la cancha en sus dispositivos.
 
