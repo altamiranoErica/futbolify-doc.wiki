@@ -31,3 +31,5 @@ El hincha podrá reproducir la pista de cualquier de los espacios con actividad 
 ## UML
 
 ![](http://yuml.me/39dabaa1.png)
+
+[(*) UML editable](http://yuml.me/edit/39dabaa1)
