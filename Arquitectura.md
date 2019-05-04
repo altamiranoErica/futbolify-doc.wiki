@@ -1,3 +1,7 @@
+Los casos de usos elegidos para mostrar la arquitectura son:
+* externa: creación de espacio (usuario administrador)
+* interna: vista de espacios (usuario no registrado)
+
 ## Externa
 
 ![](https://github.com/altamiranoErica/futbolify-doc/blob/master/images/diagrama_arquitectura.png)
