@@ -22,6 +22,6 @@ Una vez finalizada la votación, el reproductor del usuario se actualizará most
 
 ## UML
 
-![](http://yuml.me/ed0ad2ea.png)
+![](http://yuml.me/18162f58.png)
 
 [(*) UML editable](http://yuml.me/edit/4f318572)
