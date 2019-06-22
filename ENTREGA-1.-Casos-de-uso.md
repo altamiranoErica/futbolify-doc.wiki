@@ -1,7 +1,7 @@
 ## Actores
 
 * Usuario administrador
-* Usuario no registrado / hincha
+
 
 ## Casos de usos
 
