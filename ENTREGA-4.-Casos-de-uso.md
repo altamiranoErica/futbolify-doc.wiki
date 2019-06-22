@@ -14,7 +14,9 @@ Cada vez que se cree una votación, se le mostrará al usuario el botón para qu
 El hincha podrá ingresar a una de las votaciones activas y elegir la próxima pista que desee escuchar.
 
 
-### Escuchar próxima canción elegida (?)
+### Escuchar próxima canción elegida
+
+Una vez finalizada la votación, el reproductor del usuario se actualizará mostrando la canción ganadora.
 
 
 
