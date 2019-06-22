@@ -13,6 +13,6 @@ El usuario podrá crear nuevas votaciones. Para esto deberá seleccionar el "esp
 
 ## UML
 
-![](http://yuml.me/e2fd766e.png)
+![](http://yuml.me/0b0711e1.png)
 
 [(*) UML editable](http://yuml.me/edit/4f318572)
