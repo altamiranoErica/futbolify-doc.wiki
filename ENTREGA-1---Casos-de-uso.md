@@ -20,21 +20,8 @@ Los datos mostrados serán: el nombre.
 El usuario podrá seleccionar la opción de crear nuevo espacio.
 Al ingresar al formulario, la primera acción será loguearse con una cuenta de Spotify y aceptar los permisos requeridos por la aplicación. A continuación, si la cuenta es válida, podrá ingresar el nombre que identificará el nuevo espacio.
 
-### Buscar pista
-
-El usuario podrá buscar pistas para el armado de próximas votaciones. 
-La búsqueda puede realizarse mediante nombre de pista, artista o álbum. El listado generado mostrará el nombre de la canción, el artista y el nombre del álbum de todos los resultados.
-
-### Vista de espacios
-
-El hincha podrá ver la lista de los espacios. Los datos mostrados serán: nombre del espacio, estado en que se encuentra la reproducción (activa, pausada, sin actividad). 
-
-### Reproducir pista
-El hincha podrá reproducir la pista de cualquier de los espacios con actividad desde la aplicación. 
-
-
 ## UML
 
-![](http://yuml.me/4f318572.png)
+![](http://yuml.me/e693ffa2.png)
 
 [(*) UML editable](http://yuml.me/edit/4f318572)
