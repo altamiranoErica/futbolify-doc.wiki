@@ -6,7 +6,7 @@ Los casos de usos elegidos para mostrar la arquitectura son:
 
 ![](https://github.com/altamiranoErica/futbolify-doc/blob/master/images/diagrama_arquitectura.png)
 
-**Space.AddComponen**: Pertenece al módulo SPACE. Es el componente encargado de generar la vista de formulario para la creación de espacio. Consta de dos partes:
+**Space.AddComponent**: Pertenece al módulo SPACE. Es el componente encargado de generar la vista de formulario para la creación de espacio. Consta de dos partes:
 * primero muestra el link para dar permisos con la cuenta de Spotify (necesario para generar el token de acceso).
 * segundo, si se validó la cuenta y se obtuvo el token, muestra el input para cargar el nombre.
 
