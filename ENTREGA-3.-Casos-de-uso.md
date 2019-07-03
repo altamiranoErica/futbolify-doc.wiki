@@ -13,6 +13,4 @@ El usuario podrá crear nuevas votaciones. Para esto deberá seleccionar el "esp
 
 ## UML
 
-![](http://yuml.me/0b0711e1.png)
-
-[(*) UML editable](http://yuml.me/edit/4f318572)
+![](https://github.com/altamiranoErica/futbolify-doc/blob/master/images/uml_entrega_3.png)
