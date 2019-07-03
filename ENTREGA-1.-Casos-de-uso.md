@@ -22,6 +22,4 @@ Al ingresar al formulario, la primera acción será loguearse con una cuenta de 
 
 ## UML
 
-![](http://yuml.me/e693ffa2.png)
-
-[(*) UML editable](http://yuml.me/edit/4f318572)
+![](https://github.com/altamiranoErica/futbolify-doc/blob/master/images/uml_entrega_1.png)
