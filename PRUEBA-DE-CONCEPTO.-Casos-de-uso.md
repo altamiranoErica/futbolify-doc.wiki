@@ -14,6 +14,4 @@ El hincha podrá reproducir la pista de cualquier de los espacios con actividad 
 
 ## UML
 
-![](http://yuml.me/951162b8.png)
-
-[(*) UML editable](http://yuml.me/edit/4f318572)
+![](https://github.com/altamiranoErica/futbolify-doc/blob/master/images/uml_prueba_de_concepto.png)
